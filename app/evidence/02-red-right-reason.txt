@@ -1,0 +1,42 @@
+
+> test
+> node --test
+
+✖ T1: nội dung chỉ có dấu cách thì bị từ chối (132.115458ms)
+✔ T2: nội dung bình thường vẫn được nhận (4.012417ms)
+✔ đặt được một lịch hợp lệ (132.584083ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (2.420084ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (5.27175ms)
+✔ hai lịch liền kề đều được nhận (3.252542ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (3.923ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (2.584333ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (3.52075ms)
+✔ hủy lịch không tồn tại trả 404 (0.857292ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 9
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 230.30225
+
+✖ failing tests:
+
+test at tests/blank-title.test.js:9:1
+✖ T1: nội dung chỉ có dấu cách thì bị từ chối (132.115458ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  201 !== 400
+  
+      at TestContext.<anonymous> (file:///Users/boizi/Desktop/Code/AI%20DRIVEN/Session%2011/homework-session-11-bank/ex03/app/tests/blank-title.test.js:11:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 201,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
